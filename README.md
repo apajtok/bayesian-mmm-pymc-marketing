@@ -2,6 +2,9 @@
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/<your-username>/<your-repo>/blob/main/notebooks/bayesian_mmm_analysis.ipynb)
 
+This analysis uses the weekly Marketing Mix Modeling dataset (`CC0: Public Domain`), originally sourced from [Kaggle (`nafees2006/mmm-dataset`)](https://www.kaggle.com/datasets/nafees2006/mmm-dataset) and [Kaggle (`nafees2006/mmm-eda`)](https://www.kaggle.com/code/nafees2006/mmm-eda/notebook).
+
+
 An end-to-end **Bayesian Marketing Mix Model (MMM)** built with `PyMC-Marketing` to quantify incremental sales attribution, channel-level **Return on Ad Spend (ROAS)**, **adstock carryover**, **diminishing returns (saturation)**, and **optimal budget allocation** across 7 paid media channels (`Google Ads`, `Instagram`, `OTT`, `TV`, `YouTube`, `Influencer`, and `Newspaper`), while controlling for holidays, competitor spend, and promotional campaigns (`BOGO`, `Coupons`, `Flash Sale`).
 
 ---
